@@ -1,0 +1,1 @@
+# Standard library only. SQLite must include FTS5.

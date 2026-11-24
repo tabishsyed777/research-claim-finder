@@ -1,0 +1,4 @@
+[
+ {"canonical":"multinli","aliases":["mnli","multi-genre nli","multi-genre natural language inference"],"source":"https://aclanthology.org/N18-1101/","additional_source":"https://aclanthology.org/N19-1423.pdf","note":"Benchmark expansion in Williams et al.; MNLI is the BERT results table abbreviation."},
+ {"canonical":"wmt 2014 english-to-german","aliases":["wmt 2014 english to german","wmt 2014 en-de","wmt14 en-de","english to german on wmt 2014"],"source":"https://arxiv.org/abs/1706.03762v7","note":"Orthographic and direction-preserving abbreviations of the abstract's benchmark name."}
+]

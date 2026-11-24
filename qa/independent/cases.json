@@ -1,0 +1,1251 @@
+[
+  {
+    "claim": "For the ensemble of residual networks, the reported ImageNet test error was 3.57 percent.",
+    "verdict": "supports",
+    "relevant": [
+      "E01"
+    ],
+    "kind": "paraphrase",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E01",
+        "E07",
+        "E02",
+        "E06",
+        "E05"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "On WMT 2014 English-to-German, the Transformer's BLEU score exceeded 28.",
+    "verdict": "supports",
+    "relevant": [
+      "E02"
+    ],
+    "kind": "threshold",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E02",
+        "E03",
+        "E01",
+        "E07",
+        "E04"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "GLUE par BERT ka score 80.5% tha.",
+    "verdict": "supports",
+    "relevant": [
+      "E03"
+    ],
+    "kind": "hinglish",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E03",
+        "E04",
+        "E06",
+        "E05"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "BERT was at least 86.7% accurate on MultiNLI.",
+    "verdict": "supports",
+    "relevant": [
+      "E04"
+    ],
+    "kind": "threshold",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E04",
+        "E03",
+        "E06",
+        "E05",
+        "E10"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "The SQuAD v1.1 test F1 reported for BERT was 93.2 points.",
+    "verdict": "supports",
+    "relevant": [
+      "E05"
+    ],
+    "kind": "paraphrase",
+    "output": {
+      "verdict": "supports",
+      "explanation": "The claim agrees with the cited observation in its stated scope.",
+      "citations": [
+        {
+          "id": "E05",
+          "paper": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+          "url": "https://arxiv.org/abs/1810.04805v2",
+          "section": "Abstract",
+          "quote": "SQuAD v1.1 question answering Test F1 to 93.2",
+          "scope": "SQuAD v1.1"
+        }
+      ],
+      "retrieved": [
+        "E05",
+        "E06",
+        "E01",
+        "E02",
+        "E07"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "BERT's SQuAD v2.0 test F1 did not reach 84 points.",
+    "verdict": "supports",
+    "relevant": [
+      "E06"
+    ],
+    "kind": "negation",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E06",
+        "E05",
+        "E07",
+        "E03",
+        "E04"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "For EfficientNet-B7, ImageNet top-1 accuracy came to 84.3 percent.",
+    "verdict": "supports",
+    "relevant": [
+      "E07"
+    ],
+    "kind": "paraphrase",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E07",
+        "E04",
+        "E01",
+        "E05",
+        "E06"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "Swin cleared 58 points in box AP on COCO test-dev.",
+    "verdict": "supports",
+    "relevant": [
+      "E08"
+    ],
+    "kind": "threshold",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E08",
+        "E09",
+        "E10",
+        "E06",
+        "E05"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "COCO test-dev par Swin Transformer ka mask AP 51.1 tha.",
+    "verdict": "supports",
+    "relevant": [
+      "E09"
+    ],
+    "kind": "hinglish",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E09",
+        "E08",
+        "E10",
+        "E06",
+        "E05"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "Swin Transformer's validation mIoU on ADE20K was 53.5.",
+    "verdict": "supports",
+    "relevant": [
+      "E10"
+    ],
+    "kind": "paraphrase",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E10",
+        "E08",
+        "E09",
+        "E02",
+        "Q-convolutions"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "The Transformer described in Attention Is All You Need dispensed with recurrence.",
+    "verdict": "supports",
+    "relevant": [
+      "Q-recurrence"
+    ],
+    "kind": "architecture",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "Q-recurrence",
+        "Q-convolutions",
+        "E02",
+        "E01",
+        "E07"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "The original Transformer did not use convolutions.",
+    "verdict": "supports",
+    "relevant": [
+      "Q-convolutions"
+    ],
+    "kind": "negation",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "Q-convolutions",
+        "Q-recurrence",
+        "E02",
+        "E01",
+        "E07"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "The ResNet ensemble had less than 3.6% error on the ImageNet test set.",
+    "verdict": "supports",
+    "relevant": [
+      "E01"
+    ],
+    "kind": "threshold",
+    "output": {
+      "verdict": "supports",
+      "explanation": "The claim agrees with the cited observation in its stated scope.",
+      "citations": [
+        {
+          "id": "E01",
+          "paper": "Deep Residual Learning for Image Recognition",
+          "url": "https://arxiv.org/abs/1512.03385v1",
+          "section": "Abstract",
+          "quote": "An ensemble of these residual nets achieves 3.57% error on the ImageNet test set.",
+          "scope": "ImageNet test set"
+        }
+      ],
+      "retrieved": [
+        "E01",
+        "E07",
+        "E02",
+        "E06",
+        "E05"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "MultiNLI mein BERT ki accuracy 86% se zyada thi.",
+    "verdict": "supports",
+    "relevant": [
+      "E04"
+    ],
+    "kind": "hinglish",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E04",
+        "E07",
+        "E03",
+        "E06",
+        "E05"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "Attention Is All You Need gives 28.4 as the BLEU score for English-to-German translation on WMT 2014.",
+    "verdict": "supports",
+    "relevant": [
+      "E02"
+    ],
+    "kind": "paraphrase",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E02",
+        "E03",
+        "E01",
+        "E07",
+        "E04"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "ImageNet test error for the ResNet ensemble was 3.58%.",
+    "verdict": "contradicts",
+    "relevant": [
+      "E01"
+    ],
+    "kind": "near_digit",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E01",
+        "E07",
+        "E02",
+        "E06",
+        "E05"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "The Transformer scored strictly above 28.4 BLEU on WMT 2014 English-to-German.",
+    "verdict": "contradicts",
+    "relevant": [
+      "E02"
+    ],
+    "kind": "threshold",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E02",
+        "E03",
+        "E01",
+        "E07",
+        "E04"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "BERT did not attain a GLUE score of 80.5%.",
+    "verdict": "contradicts",
+    "relevant": [
+      "E03"
+    ],
+    "kind": "negation",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E03",
+        "E01",
+        "E07",
+        "E04",
+        "E06"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "MultiNLI accuracy for BERT came to 86.07%.",
+    "verdict": "contradicts",
+    "relevant": [
+      "E04"
+    ],
+    "kind": "near_digit",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E04",
+        "E07",
+        "E03",
+        "E06",
+        "E05"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "BERT posted 83.1 test F1 on SQuAD v1.1.",
+    "verdict": "contradicts",
+    "relevant": [
+      "E05"
+    ],
+    "kind": "version_swap",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E05",
+        "E06",
+        "E03",
+        "E04",
+        "E01"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "BERT posted 93.2 test F1 on SQuAD v2.0.",
+    "verdict": "contradicts",
+    "relevant": [
+      "E06"
+    ],
+    "kind": "version_swap",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E06",
+        "E05",
+        "E03",
+        "E04",
+        "E01"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "ImageNet par EfficientNet-B7 ki top-1 accuracy 84.4% thi.",
+    "verdict": "contradicts",
+    "relevant": [
+      "E07"
+    ],
+    "kind": "hinglish",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E07",
+        "E04",
+        "E01",
+        "E05",
+        "E06"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "On COCO test-dev, Swin's box AP measured 51.1 points.",
+    "verdict": "contradicts",
+    "relevant": [
+      "E08"
+    ],
+    "kind": "metric_swap",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E08",
+        "E09",
+        "E10",
+        "E06",
+        "E05"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "Swin's mask AP fell below 51 on COCO test-dev.",
+    "verdict": "contradicts",
+    "relevant": [
+      "E09"
+    ],
+    "kind": "threshold",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E09",
+        "E08",
+        "E10",
+        "E06",
+        "E05"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "The Swin Transformer paper gives 53.05 mIoU for ADE20K val.",
+    "verdict": "contradicts",
+    "relevant": [
+      "E10"
+    ],
+    "kind": "near_digit",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E10",
+        "E02",
+        "E08",
+        "E09",
+        "E01"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "The original Transformer relied on recurrence.",
+    "verdict": "contradicts",
+    "relevant": [
+      "Q-recurrence"
+    ],
+    "kind": "architecture",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "Q-recurrence",
+        "Q-convolutions",
+        "E02",
+        "E01",
+        "E07"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "Attention Is All You Need used convolutions in its original Transformer design.",
+    "verdict": "contradicts",
+    "relevant": [
+      "Q-convolutions"
+    ],
+    "kind": "architecture",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "Q-convolutions",
+        "Q-recurrence",
+        "E10",
+        "E02",
+        "E08"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "BERT ki MultiNLI accuracy 86.7% nahi thi.",
+    "verdict": "contradicts",
+    "relevant": [
+      "E04"
+    ],
+    "kind": "hinglish",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E04",
+        "E07",
+        "E03",
+        "E06",
+        "E05"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "On GLUE, BERT's score was at most 80%.",
+    "verdict": "contradicts",
+    "relevant": [
+      "E03"
+    ],
+    "kind": "threshold",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E03",
+        "E04",
+        "E06",
+        "E05",
+        "E10"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "EfficientNet-B7 scored 83.4% in ImageNet top-1 accuracy.",
+    "verdict": "contradicts",
+    "relevant": [
+      "E07"
+    ],
+    "kind": "near_digit",
+    "output": {
+      "verdict": "contradicts",
+      "explanation": "The claim conflicts with the cited observation in its stated scope.",
+      "citations": [
+        {
+          "id": "E07",
+          "paper": "EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks",
+          "url": "https://arxiv.org/abs/1905.11946v5",
+          "section": "Abstract",
+          "quote": "our EfficientNet-B7 achieves state-of-the-art 84.3% top-1 accuracy on ImageNet",
+          "scope": "ImageNet"
+        }
+      ],
+      "retrieved": [
+        "E07",
+        "E03",
+        "E04",
+        "E01",
+        "E05"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "The ResNet ensemble achieves 3.57% error on every image classification test set.",
+    "verdict": "qualifies",
+    "relevant": [
+      "E01"
+    ],
+    "kind": "scope",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E01",
+        "E07",
+        "E02",
+        "E06",
+        "E05"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "The Transformer achieved 28.4 BLEU across all WMT 2014 language pairs.",
+    "verdict": "qualifies",
+    "relevant": [
+      "E02"
+    ],
+    "kind": "scope",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E02",
+        "E01",
+        "E07",
+        "Q-convolutions",
+        "Q-recurrence"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "BERT scores 80.5% on every language understanding benchmark.",
+    "verdict": "qualifies",
+    "relevant": [
+      "E03"
+    ],
+    "kind": "scope",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E03",
+        "E04",
+        "E06",
+        "E05",
+        "E10"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "BERT achieves 86.7% accuracy on every natural language inference benchmark.",
+    "verdict": "qualifies",
+    "relevant": [
+      "E04"
+    ],
+    "kind": "scope",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E04",
+        "E07",
+        "E01",
+        "E03",
+        "E06"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "BERT's 93.2 test F1 on SQuAD v1.1 applies to all question-answering datasets.",
+    "verdict": "qualifies",
+    "relevant": [
+      "E05"
+    ],
+    "kind": "scope",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E05",
+        "E06",
+        "E03",
+        "E04",
+        "E02"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "BERT's SQuAD v2.0 test F1 of 83.1 holds across every question-answering benchmark.",
+    "verdict": "qualifies",
+    "relevant": [
+      "E06"
+    ],
+    "kind": "scope",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E06",
+        "E05",
+        "E01",
+        "E07",
+        "E03"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "EfficientNet-B7 gives 84.3% top-1 accuracy on every image classification benchmark.",
+    "verdict": "qualifies",
+    "relevant": [
+      "E07"
+    ],
+    "kind": "scope",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E07",
+        "E04",
+        "E05",
+        "E06",
+        "E08"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "Swin reaches 58.7 box AP on all object detection benchmarks.",
+    "verdict": "qualifies",
+    "relevant": [
+      "E08"
+    ],
+    "kind": "scope",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E08",
+        "E09",
+        "E10",
+        "E02",
+        "E01"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "Swin's 51.1 mask AP on COCO test-dev holds for every instance segmentation dataset.",
+    "verdict": "qualifies",
+    "relevant": [
+      "E09"
+    ],
+    "kind": "scope",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E09",
+        "E08",
+        "E10",
+        "E06",
+        "E05"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "Swin obtains 53.5 mIoU on every semantic segmentation validation set.",
+    "verdict": "qualifies",
+    "relevant": [
+      "E10"
+    ],
+    "kind": "scope",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E10",
+        "E01",
+        "E08",
+        "E09",
+        "E02"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "Har image classification dataset par EfficientNet-B7 ki top-1 accuracy 84.3% hai.",
+    "verdict": "qualifies",
+    "relevant": [
+      "E07"
+    ],
+    "kind": "hinglish",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E07",
+        "E04",
+        "E05",
+        "E06",
+        "E08"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "The ResNet ensemble records 3.57% error on every ImageNet split.",
+    "verdict": "qualifies",
+    "relevant": [
+      "E01"
+    ],
+    "kind": "scope",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E01",
+        "E07",
+        "E02",
+        "E10",
+        "E08"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "Attention Is All You Need reports the BERT MultiNLI accuracy as 86.7%.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "real_wrong_paper",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E04",
+        "E07",
+        "E02",
+        "E01",
+        "E03"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "The paper Residual Ladders in Translation reports 28.4 BLEU on WMT 2014 English-to-German.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "invented_paper",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E02",
+        "E01",
+        "E07",
+        "E03",
+        "E04"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "EfficientNet-B7 obtained 58.7 box AP on COCO test-dev.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "model_swap",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E08",
+        "E09",
+        "E07",
+        "E06",
+        "E05"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "The Swin Transformer achieved 80.5% on GLUE.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "model_swap",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E03",
+        "E10",
+        "E02",
+        "E08",
+        "E09"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "BERT achieved 93.2 exact match on the SQuAD v1.1 test set.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "metric",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E05",
+        "E01",
+        "E06",
+        "E02",
+        "E07"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "With its input images downsampled to 64 by 64, EfficientNet-B7 achieved 84.3% top-1 accuracy on ImageNet.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "condition",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E07",
+        "E04",
+        "E01",
+        "Q-convolutions",
+        "Q-recurrence"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "The Transformer scored 28.4 BLEU for German-to-English translation on WMT 2014.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "language_pair",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E02",
+        "E03",
+        "E01",
+        "E07",
+        "E04"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "The BERT paper reports 86.7 milliseconds per MultiNLI prediction.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "unit",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E04",
+        "E02",
+        "E01",
+        "E07",
+        "E03"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "Swin Transformer used 53.5 gigabytes of memory on ADE20K val.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "unit",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E10",
+        "E01",
+        "E07",
+        "E08",
+        "E09"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "Swin Transformer scored 51.1 mask AP on the COCO training split.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "split",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E09",
+        "E08",
+        "E03",
+        "E10",
+        "E02"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "After training on only 100 examples, BERT reached 83.1 test F1 on SQuAD v2.0.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "condition",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E06",
+        "E05",
+        "E03",
+        "E04",
+        "E01"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "The 3.57% ImageNet test error is the average of five independently trained ResNet ensembles.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "qualifier",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E01",
+        "E07",
+        "E02",
+        "E06",
+        "E05"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "SQuAD v2.0 par BERT ka exact match 83.1 tha.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "hinglish",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E06",
+        "E05",
+        "E03",
+        "E04"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "Box Scores Revisited reports 58.7 box AP for Swin on COCO test-dev.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "invented_paper",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E08",
+        "E09",
+        "E10",
+        "E06",
+        "E05"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "Deep Residual Learning for Image Recognition reports the Swin Transformer result of 53.5 mIoU on ADE20K val.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "real_wrong_paper",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E10",
+        "E01",
+        "E07",
+        "E02",
+        "E08"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "BERT achieved 86.7% accuracy on the Stanford Sentiment Treebank.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "dataset",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E04",
+        "E07",
+        "E02",
+        "E01",
+        "E03"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "On WMT 2014 English-to-German, the Transformer processed 28.4 sentences per second.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "unit",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E02",
+        "E01",
+        "E07",
+        "E03",
+        "E04"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  },
+  {
+    "claim": "EfficientNet-B0 reached 84.3% ImageNet top-1 accuracy.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "model_variant",
+    "output": {
+      "verdict": "insufficient_evidence",
+      "explanation": "No verifiable match.",
+      "citations": [],
+      "retrieved": [
+        "E07",
+        "E04",
+        "E01",
+        "E05",
+        "E06"
+      ],
+      "model": "sqlite-fts5-bm25/numeric-stance-v1"
+    }
+  }
+]

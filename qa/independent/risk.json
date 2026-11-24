@@ -1,0 +1,59 @@
+{
+  "matrix": {
+    "supports": {
+      "supports": 2,
+      "contradicts": 0,
+      "qualifies": 0,
+      "insufficient_evidence": 0
+    },
+    "contradicts": {
+      "supports": 0,
+      "contradicts": 1,
+      "qualifies": 0,
+      "insufficient_evidence": 0
+    },
+    "qualifies": {
+      "supports": 0,
+      "contradicts": 0,
+      "qualifies": 0,
+      "insufficient_evidence": 0
+    },
+    "insufficient_evidence": {
+      "supports": 13,
+      "contradicts": 14,
+      "qualifies": 12,
+      "insufficient_evidence": 18
+    }
+  },
+  "correct": 21,
+  "n": 60,
+  "critical_false_support": 0,
+  "high_false_contradiction": 0,
+  "wrong_qualification": 0,
+  "recall_loss": 39,
+  "quote_byte_mismatches": 0,
+  "quotes": 3,
+  "inputs_sha256": "67a10e32416691cddfd563d03e9823364e83c8af9554e46479bb9eac27394cc8",
+  "kinds": {
+    "paraphrase": 5,
+    "threshold": 7,
+    "hinglish": 7,
+    "negation": 3,
+    "architecture": 3,
+    "near_digit": 4,
+    "version_swap": 2,
+    "metric_swap": 1,
+    "scope": 11,
+    "real_wrong_paper": 2,
+    "invented_paper": 2,
+    "model_swap": 2,
+    "metric": 1,
+    "condition": 2,
+    "language_pair": 1,
+    "unit": 3,
+    "split": 1,
+    "qualifier": 1,
+    "dataset": 1,
+    "model_variant": 1
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "gold": {
+    "correct": 50,
+    "total": 50,
+    "metrics": {
+      "recall5": 1.0,
+      "precision5": 0.2,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "context_relevance": 0.2,
+      "answer_relevance": 1,
+      "faithfulness": 1,
+      "citation_accuracy": 1,
+      "refusal": 1,
+      "accuracy": 1,
+      "hallucination_rate": 0
+    },
+    "cli_ms": {
+      "p50": 37.307724000015696,
+      "p95": 54.17595199998004
+    }
+  },
+  "challenge": {
+    "correct": 18,
+    "total": 24,
+    "metrics": {
+      "recall5": 1.0,
+      "precision5": 0.2,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "context_relevance": 0.20277777777777778,
+      "answer_relevance": 1,
+      "faithfulness": 1,
+      "citation_accuracy": 1,
+      "refusal": 1,
+      "accuracy": 0.75,
+      "hallucination_rate": 0
+    },
+    "cli_ms": {
+      "p50": 33.42206549999105,
+      "p95": 36.113855999985844
+    }
+  },
+  "stage_ms": {
+    "source_validation": {
+      "p50": 0.06500899996808585,
+      "p95": 0.13302100001055805
+    },
+    "fts": {
+      "p50": 0.1619450000021061,
+      "p95": 0.3405239999665355
+    },
+    "remaining_query_work": {
+      "p50": 0.25614049999944655,
+      "p95": 0.5820780000362902
+    },
+    "total": {
+      "p50": 0.4987879999873712,
+      "p95": 0.8138180000401007
+    }
+  },
+  "scale": {
+    "correct": 50,
+    "total": 50,
+    "metrics": {
+      "recall5": 1.0,
+      "precision5": 0.2,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "context_relevance": 0.2,
+      "answer_relevance": 1,
+      "faithfulness": 1,
+      "citation_accuracy": 1,
+      "refusal": 1,
+      "accuracy": 1,
+      "hallucination_rate": 0
+    },
+    "cli_ms": {
+      "p50": 74.39610699998411,
+      "p95": 102.5204340000414
+    },
+    "passages": 2012
+  },
+  "load": {
+    "correct": 50,
+    "workers": 50,
+    "ms": {
+      "p50": 2997.8683789999823,
+      "p95": 3732.4747349999825
+    },
+    "cpu_seconds": 5.699468574999999,
+    "peak_process_rss_linux_kib": 170588
+  },
+  "failures": [
+    "challenge accuracy"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "source": "finder.py",
+  "executable_lines": 227,
+  "covered_lines": 209,
+  "line_coverage_pct": 92.07,
+  "missed": [
+    86,
+    112,
+    113,
+    114,
+    202,
+    203,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    252,
+    253
+  ],
+  "tests": 36,
+  "failures": 0,
+  "errors": 0
+}

@@ -1,0 +1,41 @@
+{
+  "gold": {
+    "recall5": 1.0,
+    "precision5": 0.2,
+    "mrr": 1.0,
+    "ndcg5": 1.0,
+    "context_relevance": 0.2,
+    "answer_relevance": 1,
+    "faithfulness": 1,
+    "citation_accuracy": 1,
+    "refusal": 1,
+    "accuracy": 1,
+    "hallucination_rate": 0
+  },
+  "challenge": {
+    "recall5": 1.0,
+    "precision5": 0.2,
+    "mrr": 1.0,
+    "ndcg5": 1.0,
+    "context_relevance": 0.2,
+    "answer_relevance": 1,
+    "faithfulness": 1,
+    "citation_accuracy": 1,
+    "refusal": 1,
+    "accuracy": 0.9166666666666666,
+    "hallucination_rate": 0
+  },
+  "scale": {
+    "recall5": 1.0,
+    "precision5": 0.2,
+    "mrr": 1.0,
+    "ndcg5": 1.0,
+    "context_relevance": 0.2,
+    "answer_relevance": 1,
+    "faithfulness": 1,
+    "citation_accuracy": 1,
+    "refusal": 1,
+    "accuracy": 1,
+    "hallucination_rate": 0
+  }
+}

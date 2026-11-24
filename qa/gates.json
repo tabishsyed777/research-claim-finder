@@ -1,0 +1,1 @@
+{"accuracy_min":0.85,"recall5_min":0.8,"faithfulness_min":0.95,"citation_accuracy_min":0.95,"refusal_min":0.95,"scale_p95_ms_max":1500,"scale_drop_max":0.05}

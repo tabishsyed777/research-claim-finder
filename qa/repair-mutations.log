@@ -1,0 +1,1 @@
+[('control', 'clean'), ('invert numerical comparison', 'killed'), ('weaken strict bound', 'killed'), ('drop unit check', 'killed'), ('erase qualification', 'killed'), ('reverse polarity', 'killed'), ('drop conflict evidence', 'killed'), ('skip stale check', 'killed'), ('ignore duplicate conflict', 'killed')]

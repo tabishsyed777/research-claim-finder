@@ -1,0 +1,98 @@
+{
+  "gold": {
+    "correct": 50,
+    "total": 50,
+    "metrics": {
+      "recall5": 1.0,
+      "precision5": 0.2,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "context_relevance": 0.2,
+      "answer_relevance": 1,
+      "faithfulness": 1,
+      "citation_accuracy": 1,
+      "refusal": 1,
+      "false_supports": 0,
+      "accuracy": 1,
+      "hallucination_rate": 0
+    },
+    "cli_ms": {
+      "p50": 31.781416000001173,
+      "p95": 44.25793600000816
+    }
+  },
+  "challenge": {
+    "correct": 23,
+    "total": 24,
+    "metrics": {
+      "recall5": 1.0,
+      "precision5": 0.2,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "context_relevance": 0.2,
+      "answer_relevance": 1,
+      "faithfulness": 1,
+      "citation_accuracy": 1,
+      "refusal": 1,
+      "false_supports": 0,
+      "accuracy": 0.9583333333333334,
+      "hallucination_rate": 0
+    },
+    "cli_ms": {
+      "p50": 30.042474000026687,
+      "p95": 45.80045799997379
+    }
+  },
+  "stage_ms": {
+    "source_validation": {
+      "p50": 0.0563739999961399,
+      "p95": 0.13547200001085002
+    },
+    "fts": {
+      "p50": 0.1781550000146126,
+      "p95": 0.33315700000002835
+    },
+    "remaining_query_work": {
+      "p50": 0.528865999996242,
+      "p95": 0.7168669999941812
+    },
+    "total": {
+      "p50": 0.7586999999773525,
+      "p95": 1.1689859999819419
+    }
+  },
+  "scale": {
+    "correct": 50,
+    "total": 50,
+    "metrics": {
+      "recall5": 1.0,
+      "precision5": 0.2,
+      "mrr": 1.0,
+      "ndcg5": 1.0,
+      "context_relevance": 0.2,
+      "answer_relevance": 1,
+      "faithfulness": 1,
+      "citation_accuracy": 1,
+      "refusal": 1,
+      "false_supports": 0,
+      "accuracy": 1,
+      "hallucination_rate": 0
+    },
+    "cli_ms": {
+      "p50": 65.52354999999466,
+      "p95": 101.21014599997125
+    },
+    "passages": 2012
+  },
+  "load": {
+    "correct": 50,
+    "workers": 50,
+    "ms": {
+      "p50": 2291.5468555000016,
+      "p95": 2777.816506000022
+    },
+    "cpu_seconds": 4.266568541,
+    "peak_process_rss_linux_kib": 220636
+  },
+  "failures": []
+}

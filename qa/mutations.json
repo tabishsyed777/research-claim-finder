@@ -1,0 +1,86 @@
+[
+  {
+    "name": "control",
+    "status": "clean",
+    "evidence": []
+  },
+  {
+    "name": "invert numerical comparison",
+    "status": "killed",
+    "evidence": [
+      "FAIL: test_concurrency (test_finder.Pipeline.test_concurrency)",
+      "FAIL: test_evidence (test_finder.Pipeline.test_evidence)",
+      "FAIL: test_input_change_during_build (test_finder.Pipeline.test_input_change_during_build)",
+      "FAIL: test_paraphrases (test_finder.Pipeline.test_paraphrases)",
+      "FAIL: test_persistence_updates (test_finder.Pipeline.test_persistence_updates)",
+      "FAIL: test_qualification (test_finder.Pipeline.test_qualification)",
+      "FAIL: test_store_recovery (test_finder.Pipeline.test_store_recovery)",
+      "FAIL: test_strict_bound (test_finder.Pipeline.test_strict_bound)",
+      "FAIL: test_unit_guards (test_finder.Pipeline.test_unit_guards)",
+      "FAIL: test_bounds (test_finder.Semantics.test_bounds)",
+      "FAIL: test_alias_and_shared_language (test_risk.RiskTests.test_alias_and_shared_language)",
+      "FAIL: test_numeric_and_context (test_risk.RiskTests.test_numeric_and_context) (suffix='86.70%')",
+      "FAIL: test_numeric_and_context (test_risk.RiskTests.test_numeric_and_context) (suffix='at least 86.7%')",
+      "FAIL: test_numeric_and_context (test_risk.RiskTests.test_numeric_and_context) (suffix='exactly 86.7%')",
+      "FAIL: test_numeric_and_context (test_risk.RiskTests.test_numeric_and_context) (suffix='did not exceed 86.7%')",
+      "FAIL: test_numeric_and_context (test_risk.RiskTests.test_numeric_and_context) (suffix='about 87%')",
+      "FAIL: test_numeric_and_context (test_risk.RiskTests.test_numeric_and_context) (suffix='87.6%')",
+      "FAIL: test_numeric_and_context (test_risk.RiskTests.test_numeric_and_context) (suffix='above 86.7%')",
+      "FAIL: test_numeric_and_context (test_risk.RiskTests.test_numeric_and_context) (suffix='about 86%')",
+      "FAIL: test_numeric_and_context (test_risk.RiskTests.test_numeric_and_context) (suffix='0.867%')"
+    ]
+  },
+  {
+    "name": "weaken strict bound",
+    "status": "killed",
+    "evidence": [
+      "FAIL: test_strict_bound (test_finder.Pipeline.test_strict_bound)",
+      "FAIL: test_bounds (test_finder.Semantics.test_bounds)",
+      "FAIL: test_numeric_and_context (test_risk.RiskTests.test_numeric_and_context) (suffix='above 86.7%')"
+    ]
+  },
+  {
+    "name": "drop unit check",
+    "status": "killed",
+    "evidence": [
+      "FAIL: test_percent_required (test_finder.Pipeline.test_percent_required)",
+      "FAIL: test_numeric_and_context (test_risk.RiskTests.test_numeric_and_context) (suffix='0.867')"
+    ]
+  },
+  {
+    "name": "erase qualification",
+    "status": "killed",
+    "evidence": [
+      "FAIL: test_qualification (test_finder.Pipeline.test_qualification)"
+    ]
+  },
+  {
+    "name": "reverse polarity",
+    "status": "killed",
+    "evidence": [
+      "FAIL: test_architecture_polarity (test_finder.Pipeline.test_architecture_polarity)",
+      "FAIL: test_paraphrases (test_finder.Pipeline.test_paraphrases)"
+    ]
+  },
+  {
+    "name": "drop conflict evidence",
+    "status": "killed",
+    "evidence": [
+      "FAIL: test_conflict_below_k (test_finder.Pipeline.test_conflict_below_k)"
+    ]
+  },
+  {
+    "name": "skip stale check",
+    "status": "killed",
+    "evidence": [
+      "FAIL: test_persistence_updates (test_finder.Pipeline.test_persistence_updates)"
+    ]
+  },
+  {
+    "name": "ignore duplicate conflict",
+    "status": "killed",
+    "evidence": [
+      "FAIL: test_duplicates_and_rollback (test_finder.Pipeline.test_duplicates_and_rollback)"
+    ]
+  }
+]

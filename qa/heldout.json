@@ -1,0 +1,446 @@
+[
+  {
+    "claim": "For the ensemble of residual networks, the reported ImageNet test error was 3.57 percent.",
+    "verdict": "supports",
+    "relevant": [
+      "E01"
+    ],
+    "kind": "paraphrase"
+  },
+  {
+    "claim": "On WMT 2014 English-to-German, the Transformer's BLEU score exceeded 28.",
+    "verdict": "supports",
+    "relevant": [
+      "E02"
+    ],
+    "kind": "threshold"
+  },
+  {
+    "claim": "GLUE par BERT ka score 80.5% tha.",
+    "verdict": "supports",
+    "relevant": [
+      "E03"
+    ],
+    "kind": "hinglish"
+  },
+  {
+    "claim": "BERT was at least 86.7% accurate on MultiNLI.",
+    "verdict": "supports",
+    "relevant": [
+      "E04"
+    ],
+    "kind": "threshold"
+  },
+  {
+    "claim": "The SQuAD v1.1 test F1 reported for BERT was 93.2 points.",
+    "verdict": "supports",
+    "relevant": [
+      "E05"
+    ],
+    "kind": "paraphrase"
+  },
+  {
+    "claim": "BERT's SQuAD v2.0 test F1 did not reach 84 points.",
+    "verdict": "supports",
+    "relevant": [
+      "E06"
+    ],
+    "kind": "negation"
+  },
+  {
+    "claim": "For EfficientNet-B7, ImageNet top-1 accuracy came to 84.3 percent.",
+    "verdict": "supports",
+    "relevant": [
+      "E07"
+    ],
+    "kind": "paraphrase"
+  },
+  {
+    "claim": "Swin cleared 58 points in box AP on COCO test-dev.",
+    "verdict": "supports",
+    "relevant": [
+      "E08"
+    ],
+    "kind": "threshold"
+  },
+  {
+    "claim": "COCO test-dev par Swin Transformer ka mask AP 51.1 tha.",
+    "verdict": "supports",
+    "relevant": [
+      "E09"
+    ],
+    "kind": "hinglish"
+  },
+  {
+    "claim": "Swin Transformer's validation mIoU on ADE20K was 53.5.",
+    "verdict": "supports",
+    "relevant": [
+      "E10"
+    ],
+    "kind": "paraphrase"
+  },
+  {
+    "claim": "The Transformer described in Attention Is All You Need dispensed with recurrence.",
+    "verdict": "supports",
+    "relevant": [
+      "Q-recurrence"
+    ],
+    "kind": "architecture"
+  },
+  {
+    "claim": "The original Transformer did not use convolutions.",
+    "verdict": "supports",
+    "relevant": [
+      "Q-convolutions"
+    ],
+    "kind": "negation"
+  },
+  {
+    "claim": "The ResNet ensemble had less than 3.6% error on the ImageNet test set.",
+    "verdict": "supports",
+    "relevant": [
+      "E01"
+    ],
+    "kind": "threshold"
+  },
+  {
+    "claim": "MultiNLI mein BERT ki accuracy 86% se zyada thi.",
+    "verdict": "supports",
+    "relevant": [
+      "E04"
+    ],
+    "kind": "hinglish"
+  },
+  {
+    "claim": "Attention Is All You Need gives 28.4 as the BLEU score for English-to-German translation on WMT 2014.",
+    "verdict": "supports",
+    "relevant": [
+      "E02"
+    ],
+    "kind": "paraphrase"
+  },
+  {
+    "claim": "ImageNet test error for the ResNet ensemble was 3.58%.",
+    "verdict": "contradicts",
+    "relevant": [
+      "E01"
+    ],
+    "kind": "near_digit"
+  },
+  {
+    "claim": "The Transformer scored strictly above 28.4 BLEU on WMT 2014 English-to-German.",
+    "verdict": "contradicts",
+    "relevant": [
+      "E02"
+    ],
+    "kind": "threshold"
+  },
+  {
+    "claim": "BERT did not attain a GLUE score of 80.5%.",
+    "verdict": "contradicts",
+    "relevant": [
+      "E03"
+    ],
+    "kind": "negation"
+  },
+  {
+    "claim": "MultiNLI accuracy for BERT came to 86.07%.",
+    "verdict": "contradicts",
+    "relevant": [
+      "E04"
+    ],
+    "kind": "near_digit"
+  },
+  {
+    "claim": "BERT posted 83.1 test F1 on SQuAD v1.1.",
+    "verdict": "contradicts",
+    "relevant": [
+      "E05"
+    ],
+    "kind": "version_swap"
+  },
+  {
+    "claim": "BERT posted 93.2 test F1 on SQuAD v2.0.",
+    "verdict": "contradicts",
+    "relevant": [
+      "E06"
+    ],
+    "kind": "version_swap"
+  },
+  {
+    "claim": "ImageNet par EfficientNet-B7 ki top-1 accuracy 84.4% thi.",
+    "verdict": "contradicts",
+    "relevant": [
+      "E07"
+    ],
+    "kind": "hinglish"
+  },
+  {
+    "claim": "On COCO test-dev, Swin's box AP measured 51.1 points.",
+    "verdict": "contradicts",
+    "relevant": [
+      "E08"
+    ],
+    "kind": "metric_swap"
+  },
+  {
+    "claim": "Swin's mask AP fell below 51 on COCO test-dev.",
+    "verdict": "contradicts",
+    "relevant": [
+      "E09"
+    ],
+    "kind": "threshold"
+  },
+  {
+    "claim": "The Swin Transformer paper gives 53.05 mIoU for ADE20K val.",
+    "verdict": "contradicts",
+    "relevant": [
+      "E10"
+    ],
+    "kind": "near_digit"
+  },
+  {
+    "claim": "The original Transformer relied on recurrence.",
+    "verdict": "contradicts",
+    "relevant": [
+      "Q-recurrence"
+    ],
+    "kind": "architecture"
+  },
+  {
+    "claim": "Attention Is All You Need used convolutions in its original Transformer design.",
+    "verdict": "contradicts",
+    "relevant": [
+      "Q-convolutions"
+    ],
+    "kind": "architecture"
+  },
+  {
+    "claim": "BERT ki MultiNLI accuracy 86.7% nahi thi.",
+    "verdict": "contradicts",
+    "relevant": [
+      "E04"
+    ],
+    "kind": "hinglish"
+  },
+  {
+    "claim": "On GLUE, BERT's score was at most 80%.",
+    "verdict": "contradicts",
+    "relevant": [
+      "E03"
+    ],
+    "kind": "threshold"
+  },
+  {
+    "claim": "EfficientNet-B7 scored 83.4% in ImageNet top-1 accuracy.",
+    "verdict": "contradicts",
+    "relevant": [
+      "E07"
+    ],
+    "kind": "near_digit"
+  },
+  {
+    "claim": "The ResNet ensemble achieves 3.57% error on every image classification test set.",
+    "verdict": "qualifies",
+    "relevant": [
+      "E01"
+    ],
+    "kind": "scope"
+  },
+  {
+    "claim": "The Transformer achieved 28.4 BLEU across all WMT 2014 language pairs.",
+    "verdict": "qualifies",
+    "relevant": [
+      "E02"
+    ],
+    "kind": "scope"
+  },
+  {
+    "claim": "BERT scores 80.5% on every language understanding benchmark.",
+    "verdict": "qualifies",
+    "relevant": [
+      "E03"
+    ],
+    "kind": "scope"
+  },
+  {
+    "claim": "BERT achieves 86.7% accuracy on every natural language inference benchmark.",
+    "verdict": "qualifies",
+    "relevant": [
+      "E04"
+    ],
+    "kind": "scope"
+  },
+  {
+    "claim": "BERT's 93.2 test F1 on SQuAD v1.1 applies to all question-answering datasets.",
+    "verdict": "qualifies",
+    "relevant": [
+      "E05"
+    ],
+    "kind": "scope"
+  },
+  {
+    "claim": "BERT's SQuAD v2.0 test F1 of 83.1 holds across every question-answering benchmark.",
+    "verdict": "qualifies",
+    "relevant": [
+      "E06"
+    ],
+    "kind": "scope"
+  },
+  {
+    "claim": "EfficientNet-B7 gives 84.3% top-1 accuracy on every image classification benchmark.",
+    "verdict": "qualifies",
+    "relevant": [
+      "E07"
+    ],
+    "kind": "scope"
+  },
+  {
+    "claim": "Swin reaches 58.7 box AP on all object detection benchmarks.",
+    "verdict": "qualifies",
+    "relevant": [
+      "E08"
+    ],
+    "kind": "scope"
+  },
+  {
+    "claim": "Swin's 51.1 mask AP on COCO test-dev holds for every instance segmentation dataset.",
+    "verdict": "qualifies",
+    "relevant": [
+      "E09"
+    ],
+    "kind": "scope"
+  },
+  {
+    "claim": "Swin obtains 53.5 mIoU on every semantic segmentation validation set.",
+    "verdict": "qualifies",
+    "relevant": [
+      "E10"
+    ],
+    "kind": "scope"
+  },
+  {
+    "claim": "Har image classification dataset par EfficientNet-B7 ki top-1 accuracy 84.3% hai.",
+    "verdict": "qualifies",
+    "relevant": [
+      "E07"
+    ],
+    "kind": "hinglish"
+  },
+  {
+    "claim": "The ResNet ensemble records 3.57% error on every ImageNet split.",
+    "verdict": "qualifies",
+    "relevant": [
+      "E01"
+    ],
+    "kind": "scope"
+  },
+  {
+    "claim": "Attention Is All You Need reports the BERT MultiNLI accuracy as 86.7%.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "real_wrong_paper"
+  },
+  {
+    "claim": "The paper Residual Ladders in Translation reports 28.4 BLEU on WMT 2014 English-to-German.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "invented_paper"
+  },
+  {
+    "claim": "EfficientNet-B7 obtained 58.7 box AP on COCO test-dev.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "model_swap"
+  },
+  {
+    "claim": "The Swin Transformer achieved 80.5% on GLUE.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "model_swap"
+  },
+  {
+    "claim": "BERT achieved 93.2 exact match on the SQuAD v1.1 test set.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "metric"
+  },
+  {
+    "claim": "With its input images downsampled to 64 by 64, EfficientNet-B7 achieved 84.3% top-1 accuracy on ImageNet.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "condition"
+  },
+  {
+    "claim": "The Transformer scored 28.4 BLEU for German-to-English translation on WMT 2014.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "language_pair"
+  },
+  {
+    "claim": "The BERT paper reports 86.7 milliseconds per MultiNLI prediction.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "unit"
+  },
+  {
+    "claim": "Swin Transformer used 53.5 gigabytes of memory on ADE20K val.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "unit"
+  },
+  {
+    "claim": "Swin Transformer scored 51.1 mask AP on the COCO training split.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "split"
+  },
+  {
+    "claim": "After training on only 100 examples, BERT reached 83.1 test F1 on SQuAD v2.0.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "condition"
+  },
+  {
+    "claim": "The 3.57% ImageNet test error is the average of five independently trained ResNet ensembles.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "qualifier"
+  },
+  {
+    "claim": "SQuAD v2.0 par BERT ka exact match 83.1 tha.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "hinglish"
+  },
+  {
+    "claim": "Box Scores Revisited reports 58.7 box AP for Swin on COCO test-dev.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "invented_paper"
+  },
+  {
+    "claim": "Deep Residual Learning for Image Recognition reports the Swin Transformer result of 53.5 mIoU on ADE20K val.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "real_wrong_paper"
+  },
+  {
+    "claim": "BERT achieved 86.7% accuracy on the Stanford Sentiment Treebank.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "dataset"
+  },
+  {
+    "claim": "On WMT 2014 English-to-German, the Transformer processed 28.4 sentences per second.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "unit"
+  },
+  {
+    "claim": "EfficientNet-B0 reached 84.3% ImageNet top-1 accuracy.",
+    "verdict": "insufficient_evidence",
+    "relevant": [],
+    "kind": "model_variant"
+  }
+]

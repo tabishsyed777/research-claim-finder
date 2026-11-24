@@ -1,0 +1,41 @@
+test_architecture_polarity (test_finder.Pipeline.test_architecture_polarity) ... ok
+test_concurrency (test_finder.Pipeline.test_concurrency) ... ok
+test_conflict_below_k (test_finder.Pipeline.test_conflict_below_k) ... ok
+test_duplicates_and_rollback (test_finder.Pipeline.test_duplicates_and_rollback) ... ok
+test_evidence (test_finder.Pipeline.test_evidence) ... ok
+test_file_errors (test_finder.Pipeline.test_file_errors) ... ok
+test_input_change_during_build (test_finder.Pipeline.test_input_change_during_build) ... ok
+test_large_unicode_quote (test_finder.Pipeline.test_large_unicode_quote) ... ok
+test_metadata (test_finder.Pipeline.test_metadata) ... ok
+test_negative_queries (test_finder.Pipeline.test_negative_queries) ... ok
+test_order (test_finder.Pipeline.test_order) ... ok
+test_paraphrases (test_finder.Pipeline.test_paraphrases) ... ok
+test_percent_required (test_finder.Pipeline.test_percent_required) ... ok
+test_persistence_updates (test_finder.Pipeline.test_persistence_updates) ... ok
+test_private_and_injection (test_finder.Pipeline.test_private_and_injection) ... ok
+test_qualification (test_finder.Pipeline.test_qualification) ... ok
+test_real_cli (test_finder.Pipeline.test_real_cli) ... ok
+test_session_and_ties (test_finder.Pipeline.test_session_and_ties) ... ok
+test_store_recovery (test_finder.Pipeline.test_store_recovery) ... ok
+test_strict_bound (test_finder.Pipeline.test_strict_bound) ... ok
+test_unit_guards (test_finder.Pipeline.test_unit_guards) ... ok
+test_units_precision (test_finder.Pipeline.test_units_precision) ... ok
+test_validation (test_finder.Pipeline.test_validation) ... ok
+test_bounds (test_finder.Semantics.test_bounds) ... ok
+test_normalization (test_finder.Semantics.test_normalization) ... ok
+test_alias_and_shared_language (test_risk.RiskTests.test_alias_and_shared_language) ... ok
+test_malformed (test_risk.RiskTests.test_malformed) ... ok
+test_numeric_and_context (test_risk.RiskTests.test_numeric_and_context) ... ok
+test_original_bytes (test_risk.RiskTests.test_original_bytes) ... ok
+test_oversized (test_risk.RiskTests.test_oversized) ... ok
+test_stale_digest (test_risk.RiskTests.test_stale_digest) ... ok
+test_tamper_deletion (test_risk.RiskTests.test_tamper_deletion) ... ok
+test_tamper_duplicate (test_risk.RiskTests.test_tamper_duplicate) ... ok
+test_tamper_number (test_risk.RiskTests.test_tamper_number) ... ok
+test_tamper_swapped_ids (test_risk.RiskTests.test_tamper_swapped_ids) ... ok
+test_traversal (test_risk.RiskTests.test_traversal) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 1.166s
+
+OK
