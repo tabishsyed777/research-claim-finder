@@ -12,7 +12,7 @@ ROOT=Path(__file__).resolve().parents[1]
 class RiskTests(unittest.TestCase):
     def setUp(self):
         self.temp=tempfile.TemporaryDirectory();self.addCleanup(self.temp.cleanup)
-        self.db=Path(self.temp.name)/'index.sqlite'
+        self.db=Path(self.temp.name).resolve()/'index.sqlite'
         self.src=ROOT/'data/papers.json'
         finder.build(self.src,self.db)
     def cli(self,*args):

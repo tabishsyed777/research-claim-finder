@@ -25,7 +25,7 @@ ROOT=Path(__file__).resolve().parents[1]
 class Pipeline(unittest.TestCase):
     def setUp(self):
         tmp=tempfile.TemporaryDirectory();self.addCleanup(tmp.cleanup)
-        self.root=Path(tmp.name);self.src=self.root/'papers.json';self.db=self.root/'index.sqlite'
+        self.root=Path(tmp.name).resolve();self.src=self.root/'papers.json';self.db=self.root/'index.sqlite'
         shutil.copy(ROOT/'data/papers.json',self.src)
         self.rows=json.loads(self.src.read_text())
     def build(self):f.build(self.src,self.db)
