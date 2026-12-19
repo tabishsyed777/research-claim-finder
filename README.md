@@ -58,3 +58,18 @@ Both Support Ticket Matcher and Research Claim Finder use the same small, inspec
 ## Index trust boundary
 
 On macOS or Linux, build writes a bounded SQLite image and a SHA-256 sidecar under a local file lock. Check verifies the exact bytes before opening a private in-memory snapshot. Keep the digest under trusted local control. Rebuild after moving the corpus. The integrity test suite also checks original quoted UTF-8 bytes, including line endings. See [security and evaluation notes](RISK-REVIEW.md).
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["research-claim-finder"]
+    root --> n0["qa/ (29 files): Project file"]
+    root --> n1["data/ (3 files): Datasets"]
+    root --> n2["tests/ (3 files): Automated tests"]
+    root --> n3["coverage_run.py: Python source module"]
+    root --> n4["evaluate.py: Python source module"]
+    root --> n5["finder.py: Python source module"]
+```
