@@ -3,7 +3,6 @@ import argparse
 from collections import Counter
 from pathlib import Path
 import hashlib
-import json
 from tempfile import TemporaryDirectory
 from evaluate import QA,ROOT,cli,load,write
 
